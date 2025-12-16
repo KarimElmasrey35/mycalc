@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="age-check">
+            <h1 class="age-check-title">Please enter your age</h1>
+            <input id="age-input" type="number" class="age-input">
+            <button id="age-check-button" class="age-check-button">Check</button>
+        </div>
+        <div class="calculator">
+            <h1 class="calculator-title">Calculator</h1>
+            <input type="text" id="result" disabled placeholder="0">
+            <div class="buttons">
+                <button class="button clear" onclick="clearResult()">Clear</button>
+                <button class="button clear" onclick="deleteLast()">Delete</button>
+                <button class="button" onclick="insert(7)">7</button>
+                <button class="button" onclick="insert(8)">8</button>
+                <button class="button" onclick="insert(9)">9</button>
+                <button class="button operator" onclick="insert('/')">/</button>
+                <button class="button" onclick="insert(4)">4</button>
+                <button class="button" onclick="insert(5)">5</button>
+                <button class="button" onclick="insert(6)">6</button>
+                <button class="button operator" onclick="insert('*')">X</button>
+                <button class="button" onclick="insert(1)">1</button>
+                <button class="button" onclick="insert(2)">2</button>
+                <button class="button" onclick="insert(3)">3</button>
+                <button class="button operator" onclick="insert('-')">-</button>
+                <button class="button" onclick="insert(0)">0</button>
+                <button class="button" onclick="insert('.')">.</button>
+                <button class="button operator" onclick="insert('%')">%</button>
+                <button class="button operator" onclick="insert('+')">+</button>
+                <button class="button equal" onclick="calculate()">=</button>
+            </div>
+        </div>
+        <div class="apology-message">
+            <h1>Sorry, your age is less than 18 You can't use this calculator</h1>
+            <button id="close-button">Close</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

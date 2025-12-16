@@ -1,0 +1,272 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: Linear-gradient(to right, #ffffff, #d1d1d1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 80%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/** Start age check **/
+.age-check{
+    /* display: none; */
+    letter-spacing: 1px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 0 auto;
+    width: 85%;
+    max-width: 400px;
+}
+
+.age-check-title{
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.age-input{
+    display: block;
+    margin: 0 auto;
+    padding: 5px;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    border: 1px solid #0e2118;
+    -webkit-border: 1px solid #0e2118;
+    -moz-border: 1px solid #0e2118;
+    -ms-border: 1px solid #0e2118;
+    -o-border: 1px solid #0e2118;
+}
+
+.age-check-button{
+    display: block;
+    margin: 0 auto;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: #29b808;
+    color: rgb(255, 255, 255);
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+    -webkit-transition: background 0.3s ease-in-out;
+    -moz-transition: background 0.3s ease-in-out;
+    -ms-transition: background 0.3s ease-in-out;
+    -o-transition: background 0.3s ease-in-out;
+}
+
+.age-check-button:hover{
+    background-color: #0bd515;
+    color: white;
+    transform: translateY(-4px);
+    -webkit-transform: translateY(-4px);
+    -moz-transform: translateY(-4px);
+    -ms-transform: translateY(-4px);
+    -o-transform: translateY(-4px);
+}
+/** End age check **/
+
+
+/** Start calculator **/
+.calculator{
+    display: none;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.888);
+    color: rgb(255, 255, 255);
+    padding: 14px 8px;
+    border-radius: 5px;
+    box-shadow: #928f8f 0px 5px 15px 5px;
+    margin: 0 auto;
+    width: 85%;
+    max-width: 400px;
+}
+
+.calculator-title{
+    margin-top: 10px;
+}
+
+#result{
+    display: block;
+    margin: 0 auto;
+    padding: 5px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.button{
+    padding: 10px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    border: none;
+    background-color: #29b808;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+    -webkit-transition: background 0.3s ease-in-out;
+    -moz-transition: background 0.3s ease-in-out;
+    -ms-transition: background 0.3s ease-in-out;
+    -o-transition: background 0.3s ease-in-out;
+}
+
+.button:hover{
+    background-color: #0bd515;
+    color: white;
+    transform: translateY(-4px);
+    -webkit-transform: translateY(-4px);
+    -moz-transform: translateY(-4px);
+    -ms-transform: translateY(-4px);
+    -o-transform: translateY(-4px);
+}
+
+.clear{
+    display: block;
+    grid-column: span 2;
+    background-color: #cc0707;
+    color: white;
+}
+
+.clear:hover{
+    background-color: #ff0000;
+    color: white;
+    transform: translateY(-4px);
+    -webkit-transform: translateY(-4px);
+    -moz-transform: translateY(-4px);
+    -ms-transform: translateY(-4px);
+    -o-transform: translateY(-4px);
+}
+
+.operator{
+    background-color: #b307d5;
+    color: white;
+}
+
+.operator:hover{
+    background-color: #d000ff;
+    color: white;
+    transform: translateY(-4px);
+    -webkit-transform: translateY(-4px);
+    -moz-transform: translateY(-4px);
+    -ms-transform: translateY(-4px);
+    -o-transform: translateY(-4px);
+}
+
+.equal{
+    grid-column: span 4;
+    background-color: #070ad5;
+    color: white;
+}
+
+.equal:hover{
+    background-color: #3300ff;
+    color: white;
+    transform: translateY(-4px);
+    -webkit-transform: translateY(-4px);
+    -moz-transform: translateY(-4px);
+    -ms-transform: translateY(-4px);
+    -o-transform: translateY(-4px);
+}
+/** End calculator **/
+
+/** Start apology **/
+.apology-message{
+    display: none;
+    text-align: center;
+    background-color: rgba(255, 0, 0, 0.888);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin: 5px;
+    width: 85%;
+    max-width: 400px;
+}
+
+.apology-message h1{
+    display: block;
+    margin: 0 auto;
+    padding: 5px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    background-color: rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.apology-message button{
+    display: block;
+    margin: 5px auto 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    border: none;
+    background-color: #29b808;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+    -webkit-transition: background 0.3s ease-in-out;
+    -moz-transition: background 0.3s ease-in-out;
+    -ms-transition: background 0.3s ease-in-out;
+    -o-transition: background 0.3s ease-in-out;
+}
+
+.apology-message button:hover{
+    background-color: #0bd515;
+}
+/** End apology **/
